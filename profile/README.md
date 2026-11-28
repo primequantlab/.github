@@ -18,7 +18,7 @@
 ---
 
 ### Open Research
-- [`alpha-research-sdk`](https://github.com/prime-quant-lab/alpha-research-sdk) — Standardized strategy interface (`BaseAlphaStrategy`) and deterministic backtesting harness (`StrategyBacktestEngine`)
+- [`alpha-research-sdk`](https://github.com/primequantlab/alpha-research-sdk) — Standardized strategy interface (`BaseAlphaStrategy`) and deterministic backtesting harness (`StrategyBacktestEngine`)
 
 ---
 
